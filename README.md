@@ -70,6 +70,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0088-merge-sorted-array](https://github.com/ChilluQ/DSAQN2026/tree/master/0088-merge-sorted-array) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/ChilluQ/DSAQN2026/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0283-move-zeroes](https://github.com/ChilluQ/DSAQN2026/tree/master/0283-move-zeroes) |
+| [0345-reverse-vowels-of-a-string](https://github.com/ChilluQ/DSAQN2026/tree/master/0345-reverse-vowels-of-a-string) |
 | [0977-squares-of-a-sorted-array](https://github.com/ChilluQ/DSAQN2026/tree/master/0977-squares-of-a-sorted-array) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/ChilluQ/DSAQN2026/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/ChilluQ/DSAQN2026/tree/master/2149-rearrange-array-elements-by-sign) |
@@ -156,6 +157,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0049-group-anagrams](https://github.com/ChilluQ/DSAQN2026/tree/master/0049-group-anagrams) |
+| [0345-reverse-vowels-of-a-string](https://github.com/ChilluQ/DSAQN2026/tree/master/0345-reverse-vowels-of-a-string) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/ChilluQ/DSAQN2026/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [3894-traffic-signal-color](https://github.com/ChilluQ/DSAQN2026/tree/master/3894-traffic-signal-color) |
 ## Prefix Sum
