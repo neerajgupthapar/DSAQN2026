@@ -86,6 +86,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0069-sqrtx](https://github.com/ChilluQ/DSAQN2026/tree/master/0069-sqrtx) |
 | [0292-nim-game](https://github.com/ChilluQ/DSAQN2026/tree/master/0292-nim-game) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/ChilluQ/DSAQN2026/tree/master/1295-find-numbers-with-even-number-of-digits) |
+| [2235-add-two-integers](https://github.com/ChilluQ/DSAQN2026/tree/master/2235-add-two-integers) |
 | [3875-construct-uniform-parity-array-i](https://github.com/ChilluQ/DSAQN2026/tree/master/3875-construct-uniform-parity-array-i) |
 ## Recursion
 |  |
