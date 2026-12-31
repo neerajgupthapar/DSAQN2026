@@ -25,6 +25,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0977-squares-of-a-sorted-array](https://github.com/ChilluQ/DSAQN2026/tree/master/0977-squares-of-a-sorted-array) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/ChilluQ/DSAQN2026/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [1470-shuffle-the-array](https://github.com/ChilluQ/DSAQN2026/tree/master/1470-shuffle-the-array) |
+| [1662-check-if-two-string-arrays-are-equivalent](https://github.com/ChilluQ/DSAQN2026/tree/master/1662-check-if-two-string-arrays-are-equivalent) |
 | [1752-check-if-array-is-sorted-and-rotated](https://github.com/ChilluQ/DSAQN2026/tree/master/1752-check-if-array-is-sorted-and-rotated) |
 | [1929-concatenation-of-array](https://github.com/ChilluQ/DSAQN2026/tree/master/1929-concatenation-of-array) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/ChilluQ/DSAQN2026/tree/master/1961-check-if-string-is-a-prefix-of-array) |
@@ -160,6 +161,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0049-group-anagrams](https://github.com/ChilluQ/DSAQN2026/tree/master/0049-group-anagrams) |
 | [0151-reverse-words-in-a-string](https://github.com/ChilluQ/DSAQN2026/tree/master/0151-reverse-words-in-a-string) |
 | [0345-reverse-vowels-of-a-string](https://github.com/ChilluQ/DSAQN2026/tree/master/0345-reverse-vowels-of-a-string) |
+| [1662-check-if-two-string-arrays-are-equivalent](https://github.com/ChilluQ/DSAQN2026/tree/master/1662-check-if-two-string-arrays-are-equivalent) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/ChilluQ/DSAQN2026/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [3894-traffic-signal-color](https://github.com/ChilluQ/DSAQN2026/tree/master/3894-traffic-signal-color) |
 ## Prefix Sum
